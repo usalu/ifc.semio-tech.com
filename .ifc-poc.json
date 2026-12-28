@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "build": "ifc-proof-of-concept",
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "404.html",
+      "bytes": 888,
+      "sha256": "03a86333b85fc1b3ac7de87f1e7fbb2a7d1015e12fddf2595c3bcd3b7a651808"
+    },
+    {
+      "path": "CNAME",
+      "bytes": 19,
+      "sha256": "373e2da6ad92bcff88b3baed410e7a739d971bf163579098a93dbf7b87cc3829"
+    },
+    {
+      "path": "app.js",
+      "bytes": 3532674,
+      "sha256": "59dc736a3ab8ad296286c24fc65c663ca686ead5e9fc6d19f24cb68077dd8228"
+    },
+    {
+      "path": "edition-worker.js",
+      "bytes": 2797341,
+      "sha256": "7127c6f24b7d9e4f8799aac3f96cdb1caa78ee9a4538f676bbd7fd0a9a79b65a"
+    },
+    {
+      "path": "index.html",
+      "bytes": 32759,
+      "sha256": "c73c794a6489015b1c24eb2faad3bffda399f02de9aeb1d61b8ad4d25c1b6c98"
+    },
+    {
+      "path": "loader.js",
+      "bytes": 1252,
+      "sha256": "d545e546747274fb41cdde46b726f334cf6459541a108cd5fa3de2159565cacc"
+    },
+    {
+      "path": "wall.ifc",
+      "bytes": 945,
+      "sha256": "4b8830fe56611e804a5469dfe099a6d4a0f40f421d733cfaae8b0311b1c430d0"
+    }
+  ]
+}
