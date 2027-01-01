@@ -1,0 +1,1 @@
+import{dn,Re,x,p,c,C,r,g,E,mn,jn}from"./ifc-chunk-4c85j9gt.js";import"./ifc-chunk-wp9ja807.js";export{E as IfcGeometryGraph,mn as extractIfc4x3Triangles,r as ifcAggregate,dn as ifcExtrudedAreaSteps,x as ifcIdentity,p as ifcMultiply,C as ifcNormalizeDirection,Re as ifcPlaneAngleScale,g as ifcText,c as ifcTransform,jn as readIfc4x3StepWorkerPreview};
